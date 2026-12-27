@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3 Variable", system-ui, sans-serif;
+  --font-serif: "EB Garamond", "Times New Roman", serif;
+  --color-ink: #1c2a3a;
+  --color-muted: #5d6978;
+  --color-line: #d5dae1;
+  --color-desk: #e7eaee;
+  --color-accent: #2447a8;
+}
+
+body { @apply bg-desk font-sans text-ink antialiased; }
+:focus-visible { @apply outline-2 outline-offset-2 outline-accent; }
